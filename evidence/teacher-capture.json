@@ -1,0 +1,62 @@
+{
+  "environment": "Windows IPv4 loopback",
+  "source_file": "SocketSimulator.exe",
+  "source_sha256": "26399817199af87e2fe2e79dee25edad9b36f33dd49306dca73d01b2c3b0b053",
+  "listening_port": 12146,
+  "peers": [
+    [
+      "127.0.0.1",
+      12191
+    ],
+    [
+      "127.0.0.1",
+      7518
+    ],
+    [
+      "127.0.0.1",
+      11205
+    ],
+    [
+      "127.0.0.1",
+      1718
+    ],
+    [
+      "127.0.0.1",
+      1723
+    ]
+  ],
+  "forwarded_to_port": null,
+  "frame_count": 5,
+  "frames": [
+    {
+      "connection": 1,
+      "received_at": "2026-12-03T09:38:36.087-06:00",
+      "size_bytes": 106,
+      "wire_utf8": "{\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"206.05\",\"state\":\"on\",\"time\":\"2026-12-03 09:38:36\"}\r\n"
+    },
+    {
+      "connection": 2,
+      "received_at": "2026-12-03T09:38:39.106-06:00",
+      "size_bytes": 106,
+      "wire_utf8": "{\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"209.41\",\"state\":\"on\",\"time\":\"2026-12-03 09:38:37\"}\r\n"
+    },
+    {
+      "connection": 3,
+      "received_at": "2026-12-03T09:38:40.088-06:00",
+      "size_bytes": 106,
+      "wire_utf8": "{\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"206.65\",\"state\":\"on\",\"time\":\"2026-12-03 09:38:38\"}\r\n"
+    },
+    {
+      "connection": 4,
+      "received_at": "2026-12-03T09:38:41.086-06:00",
+      "size_bytes": 106,
+      "wire_utf8": "{\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"204.38\",\"state\":\"on\",\"time\":\"2026-12-03 09:38:39\"}\r\n"
+    },
+    {
+      "connection": 5,
+      "received_at": "2026-12-03T09:38:42.086-06:00",
+      "size_bytes": 106,
+      "wire_utf8": "{\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"204.25\",\"state\":\"on\",\"time\":\"2026-12-03 09:38:40\"}\r\n"
+    }
+  ]
+}

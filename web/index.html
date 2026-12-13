@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>多媒体教室 · 用电监测台</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true"></span>教室用电监测台</a>
+      <nav aria-label="页面导航"><a href="#overview">监测总览</a><a href="#events">通信记录</a></nav>
+      <span class="connection" id="connection" role="status"><i></i><span>正在连接服务</span></span>
+    </div>
+  </header>
+  <main id="overview">
+    <section class="heading" aria-labelledby="title">
+      <div><h1 id="title">多媒体教室</h1><p>设备功率与采集控制</p></div>
+      <div class="summary">
+        <div title="保持连接，或仅上报设备在最近 10 秒内送达过采样"><span>活跃设备</span><strong id="online-count">—</strong><small>台</small></div>
+        <div><span>活跃设备最近功率合计</span><strong id="power-total">—</strong><small>W</small></div>
+      </div>
+    </section>
+    <section class="workspace" aria-label="教室设备监测">
+      <article class="plan-panel">
+        <div class="plan-heading"><h2>教室设备分布</h2><span>俯视图</span></div>
+        <div class="floor" role="group" aria-label="在教室平面图中选择设备">
+          <canvas id="floor-plan" aria-hidden="true"></canvas>
+          <button type="button" class="pin podium" data-device="1001"><i></i>讲台电脑</button>
+          <button type="button" class="pin projector" data-device="2001"><i></i>投影仪</button>
+          <button type="button" class="pin lighting" data-device="2002"><i></i>教室照明</button>
+        </div>
+        <div class="plan-legend"><span><i class="dot active"></i>在线 / 最近上报</span><span><i class="dot muted"></i>未活跃</span><span class="plan-selected"><i></i>当前选中</span></div>
+        <div class="device-box"><h3>设备列表</h3><div id="devices"></div></div>
+      </article>
+      <article class="detail" aria-labelledby="device-name">
+        <div class="detail-head"><div><div class="device-meta" id="device-meta">投影区 · ID 2001</div><h2 id="device-name">投影仪</h2></div><span class="badge" id="device-online">未接入</span></div>
+        <div class="measure"><div><span class="label">最近功率</span><div class="reading"><strong id="device-power">—</strong><span>W</span></div></div>
+          <dl class="device-states"><div><dt>电器状态</dt><dd id="switch-state">—</dd></div><div><dt>采集状态</dt><dd id="collect-state">—</dd></div></dl>
+        </div>
+        <div class="trend-heading"><h3>功率趋势</h3><span id="sample-count">暂无采样</span></div>
+        <div class="plot"><canvas id="chart" role="img" aria-label="暂无功率采样"></canvas><span id="empty-chart">等待设备上报数据</span></div>
+        <div class="last-sample"><span>最后上报</span><time id="last-seen">—</time></div>
+        <section class="control" aria-label="采集控制"><h3>采集控制</h3><div class="control-line"><label for="interval">上报间隔</label><div class="interval-field"><input id="interval" type="number" inputmode="numeric" min="1" max="3600" step="1" value="5"><span>秒</span></div><button class="apply" id="apply" disabled>应用</button></div>
+          <button class="toggle" id="toggle" disabled>暂停采集</button><div id="feedback" role="status" aria-live="polite">等待传感器连接</div>
+        </section>
+      </article>
+    </section>
+    <section class="events" id="events" aria-labelledby="event-title"><div class="events-heading"><h2 id="event-title">通信记录</h2><span>最近事件优先</span></div>
+      <div class="table-scroll"><table><thead><tr><th scope="col">时间</th><th scope="col">设备</th><th scope="col">事件</th><th scope="col">详情</th></tr></thead><tbody id="event-rows"></tbody></table></div>
+      <div class="empty-events" id="empty-events">设备连接后，通信事件将显示在这里。</div>
+    </section>
+  </main>
+</body></html>

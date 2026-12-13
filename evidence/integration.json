@@ -1,0 +1,31 @@
+{
+  "transport": "TCP/IPv4",
+  "environment": "single Windows host, independent processes",
+  "address": "127.0.0.1",
+  "started": "2026-12-03T09:43:06-06:00",
+  "pause_isolation": {
+    "projector_rows": 2,
+    "projector_rows_after": 2,
+    "other_device_gained": 2
+  },
+  "interval_seconds_observed": [
+    2.008,
+    2.044
+  ],
+  "fragmented_and_coalesced_watts": [
+    17.0,
+    19.0,
+    23.0
+  ],
+  "acknowledged_actions": [
+    "pause",
+    "set_interval",
+    "resume"
+  ],
+  "rows_preserved_after_restart": {
+    "2001": 5,
+    "2002": 8,
+    "probe": 3
+  },
+  "sqlite_integrity_check": "ok"
+}

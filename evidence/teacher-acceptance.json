@@ -1,0 +1,107 @@
+{
+  "outcome": "passed",
+  "test_started": "2026-12-03T09:50:47-06:00",
+  "environment": "Windows, IPv4 loopback, one computer",
+  "path": "SocketSimulator.exe directly to server.py TCP listener; SQLite plus HTTP history",
+  "teacher_exe_sha256": "26399817199af87e2fe2e79dee25edad9b36f33dd49306dca73d01b2c3b0b053",
+  "config": {
+    "ip": "127.0.0.1",
+    "port": "10750",
+    "id": "1001",
+    "min": "200",
+    "max": "210",
+    "interval": "1"
+  },
+  "tcp_port": 10750,
+  "http_port": 10751,
+  "concurrent_client": "sensor.py, ID 2001",
+  "sqlite_count_by_device": {
+    "1001": 6,
+    "2001": 5
+  },
+  "api_matches_database": true,
+  "server_error_events": [],
+  "sample_gaps_seconds": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "teacher_stdout_tail": [
+    "2026/12/03 09:50:53 {\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"209.41\",\"state\":\"on\",\"time\":\"2026-12-03 09:50:53\"}",
+    "2026/12/03 09:50:54 {\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"206.65\",\"state\":\"on\",\"time\":\"2026-12-03 09:50:54\"}",
+    "2026/12/03 09:50:55 read tcp 127.0.0.1:6309->127.0.0.1:10750: i/o timeout",
+    "2026/12/03 09:50:55 {\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"204.38\",\"state\":\"on\",\"time\":\"2026-12-03 09:50:55\"}",
+    "2026/12/03 09:50:56 {\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"204.25\",\"state\":\"on\",\"time\":\"2026-12-03 09:50:56\"}",
+    "2026/12/03 09:50:56 read tcp 127.0.0.1:6324->127.0.0.1:10750: i/o timeout",
+    "2026/12/03 09:50:57 read tcp 127.0.0.1:6359->127.0.0.1:10750: i/o timeout",
+    "2026/12/03 09:50:57 {\"type\":\"data\",\"id\":\"1001\",\"sn\":\"DNPLK11FNK\",\"power\":\"206.87\",\"state\":\"on\",\"time\":\"2026-12-03 09:50:57\"}"
+  ],
+  "devices_after_disconnect": [
+    {
+      "id": "1001",
+      "sn": "DNPLK11FNK",
+      "last_seen": "2026-12-03T09:50:57.053-06:00",
+      "controllable": false,
+      "power": 206.87,
+      "state": "on",
+      "name": "讲台电脑",
+      "zone": "讲台区",
+      "online": false,
+      "paused": false,
+      "interval": null
+    },
+    {
+      "id": "2001",
+      "sn": "CN85D6385B945C",
+      "last_seen": "2026-12-03T09:50:56.609-06:00",
+      "controllable": true,
+      "power": 272.0,
+      "state": "on",
+      "name": "投影仪",
+      "zone": "投影区",
+      "online": false,
+      "paused": false,
+      "interval": null
+    }
+  ],
+  "teacher_rows": [
+    {
+      "power": 206.05,
+      "state": "on",
+      "time": "2026-12-03 09:50:52",
+      "received_at": "2026-12-03T09:50:52.055-06:00"
+    },
+    {
+      "power": 209.41,
+      "state": "on",
+      "time": "2026-12-03 09:50:53",
+      "received_at": "2026-12-03T09:50:53.048-06:00"
+    },
+    {
+      "power": 206.65,
+      "state": "on",
+      "time": "2026-12-03 09:50:54",
+      "received_at": "2026-12-03T09:50:54.051-06:00"
+    },
+    {
+      "power": 204.38,
+      "state": "on",
+      "time": "2026-12-03 09:50:55",
+      "received_at": "2026-12-03T09:50:55.053-06:00"
+    },
+    {
+      "power": 204.25,
+      "state": "on",
+      "time": "2026-12-03 09:50:56",
+      "received_at": "2026-12-03T09:50:56.048-06:00"
+    },
+    {
+      "power": 206.87,
+      "state": "on",
+      "time": "2026-12-03 09:50:57",
+      "received_at": "2026-12-03T09:50:57.053-06:00"
+    }
+  ]
+}

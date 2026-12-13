@@ -1,0 +1,10 @@
+{
+  "viewport": "390x844",
+  "checks": [
+    "All 3 plan pins matched selected roster and showed empty chart with no samples.",
+    "Mobile lighting controls scrolled into view: pause/resume acknowledgements matched device ID + request ID; source remained ON while paused. Chart power, watts label, last receipt and latest history matched live API.",
+    "Silent controllable test client 2001 forced real ACK timeout; pending feedback became timeout error, last confirmed sampling and interval 3 s were preserved and controls reenabled."
+  ],
+  "physicalProjector": false,
+  "result": "pass"
+}
